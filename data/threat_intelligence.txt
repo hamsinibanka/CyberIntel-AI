@@ -1,0 +1,17 @@
+Topic: Secure Our World
+Guidance: Use strong passwords, enable multifactor authentication, recognize phishing and update software.
+Reference: https://www.cisa.gov/secure-our-world
+Website status: 200
+Checked: 2026-11-25
+
+Topic: Ransomware Prevention
+Guidance: Maintain secure backups, patch systems and prepare an incident response plan.
+Reference: https://www.cisa.gov/stopransomware
+Website status: 200
+Checked: 2026-11-25
+
+Topic: Cybersecurity Awareness
+Guidance: Improve security awareness, protect sensitive information and recognize suspicious messages.
+Reference: https://www.cisa.gov/secure-our-world
+Website status: 200
+Checked: 2026-11-25

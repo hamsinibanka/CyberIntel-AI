@@ -1,0 +1,19 @@
+[
+    "Topic: Phishing\nPhishing is a cybersecurity threat involving deceptive messages intended to obtain sensitive information.\nPrevention: Verify senders, avoid suspicious links, enable multifactor authentication and report suspicious messages.",
+    "Topic: Ransomware\nRansomware is malicious software that restricts access to files or systems and demands payment.\nPrevention: Maintain secure backups, update software and use endpoint protection.",
+    "Topic: Malware\nMalware is software designed to harm computers, networks or information.\nPrevention: Install trusted software, maintain antivirus protection and update operating systems.",
+    "Topic: Firewall\nA firewall monitors and controls network traffic according to predefined security rules.\nFirewalls help prevent unauthorized network access.",
+    "Topic: CIA Triad\nCIA stands for Confidentiality, Integrity and Availability.\nConfidentiality protects information from unauthorized access.\nIntegrity protects information from unauthorized modification.\nAvailability ensures information is accessible when required.",
+    "Topic: Network Security\nNetwork security protects computer networks and their resources.\nSecurity measures include firewalls, encryption, access controls and monitoring.",
+    "Topic: Multifactor Authentication\nMultifactor authentication requires more than one type of verification to access an account.\nIt reduces the risk of unauthorized access.",
+    "Topic: SOC\nA Security Operations Center monitors security events, identifies threats and coordinates incident response.",
+    "Topic: Digital Forensics\nDigital forensics involves collecting, preserving and analyzing digital evidence during investigations.",
+    "Topic: Cyber Threat Intelligence\nCyber threat intelligence is information about cybersecurity threats used to improve security decisions, prevention and incident response.",
+    "Topic: Vulnerability Management\nVulnerability management involves identifying, assessing, prioritizing and fixing security weaknesses.",
+    "Topic: Incident Response\nIncident response is an organized process for detecting, containing and recovering from cybersecurity incidents.",
+    "Topic: Cloud Security\nCloud security protects cloud-based applications, infrastructure and data through access controls, encryption and monitoring.",
+    "Topic: Cryptography\nCryptography protects information using mathematical techniques such as encryption, hashing and digital signatures.",
+    "Topic: Secure Our World\nGuidance: Use strong passwords, enable multifactor authentication, recognize phishing and update software.\nReference: https://www.cisa.gov/secure-our-world\nWebsite status: 200\nChecked: 2026-11-25",
+    "Topic: Ransomware Prevention\nGuidance: Maintain secure backups, patch systems and prepare an incident response plan.\nReference: https://www.cisa.gov/stopransomware\nWebsite status: 200\nChecked: 2026-11-25",
+    "Topic: Cybersecurity Awareness\nGuidance: Improve security awareness, protect sensitive information and recognize suspicious messages.\nReference: https://www.cisa.gov/secure-our-world\nWebsite status: 200\nChecked: 2026-11-25"
+]

@@ -1,0 +1,51 @@
+
+Topic: Phishing
+Phishing is a cybersecurity threat involving deceptive messages intended to obtain sensitive information.
+Prevention: Verify senders, avoid suspicious links, enable multifactor authentication and report suspicious messages.
+
+Topic: Ransomware
+Ransomware is malicious software that restricts access to files or systems and demands payment.
+Prevention: Maintain secure backups, update software and use endpoint protection.
+
+Topic: Malware
+Malware is software designed to harm computers, networks or information.
+Prevention: Install trusted software, maintain antivirus protection and update operating systems.
+
+Topic: Firewall
+A firewall monitors and controls network traffic according to predefined security rules.
+Firewalls help prevent unauthorized network access.
+
+Topic: CIA Triad
+CIA stands for Confidentiality, Integrity and Availability.
+Confidentiality protects information from unauthorized access.
+Integrity protects information from unauthorized modification.
+Availability ensures information is accessible when required.
+
+Topic: Network Security
+Network security protects computer networks and their resources.
+Security measures include firewalls, encryption, access controls and monitoring.
+
+Topic: Multifactor Authentication
+Multifactor authentication requires more than one type of verification to access an account.
+It reduces the risk of unauthorized access.
+
+Topic: SOC
+A Security Operations Center monitors security events, identifies threats and coordinates incident response.
+
+Topic: Digital Forensics
+Digital forensics involves collecting, preserving and analyzing digital evidence during investigations.
+
+Topic: Cyber Threat Intelligence
+Cyber threat intelligence is information about cybersecurity threats used to improve security decisions, prevention and incident response.
+
+Topic: Vulnerability Management
+Vulnerability management involves identifying, assessing, prioritizing and fixing security weaknesses.
+
+Topic: Incident Response
+Incident response is an organized process for detecting, containing and recovering from cybersecurity incidents.
+
+Topic: Cloud Security
+Cloud security protects cloud-based applications, infrastructure and data through access controls, encryption and monitoring.
+
+Topic: Cryptography
+Cryptography protects information using mathematical techniques such as encryption, hashing and digital signatures.
